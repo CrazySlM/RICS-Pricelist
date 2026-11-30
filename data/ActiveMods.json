@@ -1,18 +1,12 @@
 {
-  "exportedAt": "2026-11-12T13:45:25.4210385Z",
-  "totalActiveMods": 60,
+  "exportedAt": "2026-11-30T04:56:08.0695741Z",
+  "totalActiveMods": 127,
   "mods": [
-    {
-      "author": "Captolamia",
-      "name": "[CAP] RICS Personal Storage",
-      "steamId": "3790491147",
-      "version": "1.0.0"
-    },
     {
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": "1.54.0"
+      "version": "1.57.0"
     },
     {
       "author": "AlexDrake",
@@ -21,10 +15,52 @@
       "version": null
     },
     {
-      "author": "Robert Shepard",
-      "name": "[RUS] Quality And Durability (Continued)",
-      "steamId": "3665011405",
+      "author": "Local mod",
+      "name": "[DG]More Door Variants",
+      "steamId": "3832293718",
+      "version": "0.1"
+    },
+    {
+      "author": "RimTranslateBot",
+      "name": "[DG]More Door Variants [RU]",
+      "steamId": "3834363894",
       "version": null
+    },
+    {
+      "author": "HMC",
+      "name": "[HMC]Wall Furniture",
+      "steamId": "3533512691",
+      "version": null
+    },
+    {
+      "author": "Kazna",
+      "name": "[HMC]Wall Furniture rus",
+      "steamId": "3543042011",
+      "version": null
+    },
+    {
+      "author": "Nals",
+      "name": "[NL] Facial Animation - WIP",
+      "steamId": "1635901197",
+      "version": null
+    },
+    {
+      "author": "Undozed",
+      "name": "[WYD] Reinforced Walls Resumed [RUS]",
+      "steamId": "3332479699",
+      "version": null
+    },
+    {
+      "author": "Wyr3d",
+      "name": "[WYD] Reinforced Walls Reworked",
+      "steamId": "3219861022",
+      "version": null
+    },
+    {
+      "author": "Andreas Pardeike",
+      "name": "Achtung!",
+      "steamId": "730936602",
+      "version": "4.1.15"
     },
     {
       "author": "Vengie0",
@@ -33,21 +69,39 @@
       "version": "4.1.22"
     },
     {
-      "author": "vin",
-      "name": "Adaptive Simple Storage",
-      "steamId": "3297307747",
-      "version": null
-    },
-    {
-      "author": "Micharduio",
-      "name": "Adaptive Simple Storage  [RUS] [РУС]",
-      "steamId": "3513828261",
+      "author": "pashka",
+      "name": "Achtung! Russian Language",
+      "steamId": "2781519987",
       "version": null
     },
     {
       "author": "Soul, Phaneron, Bradson",
       "name": "Adaptive Storage Framework",
       "steamId": "3033901359",
+      "version": null
+    },
+    {
+      "author": "sulusdacor,  james76543,  Meltup,  leugimimi",
+      "name": "Advanced Power Plus",
+      "steamId": "2032409628",
+      "version": null
+    },
+    {
+      "author": "Nevelian",
+      "name": "Advanced Power Plus - RU",
+      "steamId": "2885987185",
+      "version": null
+    },
+    {
+      "author": "Sarg Bjornson",
+      "name": "Alpha Implants",
+      "steamId": "3275091331",
+      "version": null
+    },
+    {
+      "author": "Nevelian",
+      "name": "Alpha Implants ru ua pr",
+      "steamId": "3706873514",
       "version": null
     },
     {
@@ -75,6 +129,18 @@
       "version": "3.4.9.0"
     },
     {
+      "author": "busted_bunny",
+      "name": "Capture Them (Continued)",
+      "steamId": "3255137581",
+      "version": "1.7.0"
+    },
+    {
+      "author": "5katz",
+      "name": "Chatting on Comms",
+      "steamId": "2058332610",
+      "version": null
+    },
+    {
       "author": "CrashM",
       "name": "CM Color Coded Mood Bar [1.1+]",
       "steamId": "2006605356",
@@ -84,7 +150,7 @@
       "author": "ilyvion,  Fluffy",
       "name": "Colony Manager Redux",
       "steamId": "3310027356",
-      "version": "0.24.1"
+      "version": "0.24.2"
     },
     {
       "author": "LavaExcess",
@@ -99,9 +165,27 @@
       "version": null
     },
     {
+      "author": "avilmask",
+      "name": "Common Sense",
+      "steamId": "1561769193",
+      "version": null
+    },
+    {
+      "author": "zed_0xff",
+      "name": "Connected Bed",
+      "steamId": "2957904090",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Core",
       "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Davai",
+      "name": "Davai's Bulk Components",
+      "steamId": "3418816852",
       "version": null
     },
     {
@@ -111,16 +195,40 @@
       "version": null
     },
     {
-      "author": "telardo",
-      "name": "DragSelect",
-      "steamId": "2599942235",
-      "version": "1.7.0.1"
-    },
-    {
       "author": "Dubwise",
       "name": "Dubs Mint Menus",
       "steamId": "1446523594",
       "version": "1.3.1704"
+    },
+    {
+      "author": "Marsianso",
+      "name": "Dubs Mint Menus Russian Language",
+      "steamId": "3534087788",
+      "version": "1.6.04"
+    },
+    {
+      "author": "Zeracronius",
+      "name": "Dynamic Trade Interface",
+      "steamId": "3020706506",
+      "version": null
+    },
+    {
+      "author": "AstraTangens",
+      "name": "Dynamic Trade Interface RU",
+      "steamId": "3572772168",
+      "version": null
+    },
+    {
+      "author": "helldan",
+      "name": "Economics & Demography",
+      "steamId": "3692156692",
+      "version": null
+    },
+    {
+      "author": "kupa_",
+      "name": "ED x FT Compatibility Patch",
+      "steamId": "3711484722",
+      "version": null
     },
     {
       "author": "Slime-Senpai",
@@ -135,10 +243,40 @@
       "version": null
     },
     {
+      "author": "jaeger972",
+      "name": "Faction Territories and Vassalage",
+      "steamId": "3626725895",
+      "version": null
+    },
+    {
+      "author": "Inglix",
+      "name": "Faster Biosculpter Pod",
+      "steamId": "2576257954",
+      "version": "3.1.0"
+    },
+    {
+      "author": "astryl",
+      "name": "Flourish - Everyday Animations",
+      "steamId": "3810518822",
+      "version": "2.0.1"
+    },
+    {
+      "author": "Velc",
+      "name": "Growing Plants 24H",
+      "steamId": "2887518354",
+      "version": null
+    },
+    {
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "3.0.1.0"
+      "version": "3.0.4.0"
+    },
+    {
+      "author": "likeafox, Keahuy",
+      "name": "Haul Explicitly Reborn",
+      "steamId": "3556245703",
+      "version": "1.0.5"
     },
     {
       "author": "Ludeon Studios",
@@ -150,7 +288,19 @@
       "author": "ilyvion",
       "name": "ilyvion's Laboratory",
       "steamId": "3296362231",
-      "version": "0.28.0"
+      "version": "0.29.0"
+    },
+    {
+      "author": "Dmitry6",
+      "name": "Intimacy - A Lovin' Expansion - Русификатор",
+      "steamId": "3689845635",
+      "version": null
+    },
+    {
+      "author": "rosaline",
+      "name": "Intimacy - Friends n' Lovers",
+      "steamId": "3498422643",
+      "version": null
     },
     {
       "author": "keyz182",
@@ -162,6 +312,18 @@
       "author": "LordKuper",
       "name": "LordKuper.Common",
       "steamId": "3531352422",
+      "version": null
+    },
+    {
+      "author": "カタストロフ/NozoMe",
+      "name": "Map Mode Framework",
+      "steamId": "3296654393",
+      "version": null
+    },
+    {
+      "author": "m00nl1ght",
+      "name": "Map Preview",
+      "steamId": "2800857642",
       "version": null
     },
     {
@@ -177,6 +339,12 @@
       "version": null
     },
     {
+      "author": "NotFood",
+      "name": "MendAndRecycle",
+      "steamId": "735241897",
+      "version": null
+    },
+    {
       "author": "WexMan",
       "name": "Mines",
       "steamId": "1545681321",
@@ -184,8 +352,8 @@
     },
     {
       "author": "Andromeda",
-      "name": "Nice Bill Tab",
-      "steamId": "3520130671",
+      "name": "Nice Facial Animation",
+      "steamId": "3302079637",
       "version": null
     },
     {
@@ -195,9 +363,27 @@
       "version": null
     },
     {
+      "author": "Unon",
+      "name": "No Burn Metal",
+      "steamId": "1923990111",
+      "version": null
+    },
+    {
+      "author": "Laura 7z",
+      "name": "No Solar Flares",
+      "steamId": "2879659174",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Odyssey",
       "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Ogre",
+      "name": "OgreStack",
+      "steamId": "1447140290",
       "version": null
     },
     {
@@ -208,15 +394,27 @@
     },
     {
       "author": "Nanamy",
-      "name": "Orca Shuttle (Ru translation)",
+      "name": "Orca Shuttle (Russian language)",
       "steamId": "3536003251",
       "version": null
     },
     {
-      "author": "Zzyxzz",
-      "name": "Pick Up and Haul - Continued",
-      "steamId": "3829549663",
-      "version": "0.5.0"
+      "author": "silverskene",
+      "name": "Organ Donor Docto®",
+      "steamId": "3842664458",
+      "version": "0.2.6"
+    },
+    {
+      "author": "Mehni; Dreadarm (independent maintainer)",
+      "name": "Pick Up And Haul - Reworked",
+      "steamId": "3813653998",
+      "version": "0.7.0"
+    },
+    {
+      "author": "Lakuna",
+      "name": "Prepare Moderately",
+      "steamId": "2057362949",
+      "version": "6.10.3.0"
     },
     {
       "author": "Amnabi",
@@ -231,15 +429,21 @@
       "version": null
     },
     {
-      "author": "mastertea",
-      "name": "RandomPlus",
-      "steamId": "1434137894",
+      "author": "Hatti, pkp24",
+      "name": "QualityBuilder Unofficial 1.6",
+      "steamId": "3512466087",
+      "version": "1.6.013"
+    },
+    {
+      "author": "Reel",
+      "name": "Reel's Expanded Storage",
+      "steamId": "3237638097",
       "version": null
     },
     {
-      "author": "timur4el",
-      "name": "RandomPlus - UA, Ru",
-      "steamId": "3310983411",
+      "author": "dag0n00969",
+      "name": "Reel's Expanded Storage - Russian",
+      "steamId": "3709855188",
       "version": null
     },
     {
@@ -255,21 +459,15 @@
       "version": null
     },
     {
-      "author": "Font",
-      "name": "Rimesis",
-      "steamId": "3767949538",
-      "version": null
-    },
-    {
-      "author": "Русская локализация",
-      "name": "Rimesis — Русский перевод",
-      "steamId": "3780313608",
-      "version": null
-    },
-    {
       "author": "Jaxe",
       "name": "RimHUD",
       "steamId": "1508850027",
+      "version": null
+    },
+    {
+      "author": "Kamikadza13",
+      "name": "RimHUD rus",
+      "steamId": "2783425419",
       "version": null
     },
     {
@@ -277,6 +475,18 @@
       "name": "RimHUD zh th jp pl pr ru",
       "steamId": "2645815945",
       "version": null
+    },
+    {
+      "author": "aRandomKiwi",
+      "name": "RimSaves",
+      "steamId": "1713367505",
+      "version": null
+    },
+    {
+      "author": "vladislav",
+      "name": "Rimstein: Chem Labs & Factory Automation",
+      "steamId": "3823459420",
+      "version": "1.9.3"
     },
     {
       "author": "kanboru",
@@ -291,9 +501,27 @@
       "version": null
     },
     {
-      "author": "VSK",
-      "name": "Russian Language For Simple Sidearms",
-      "steamId": "2569415818",
+      "author": "Sandy",
+      "name": "RPG Style Inventory",
+      "steamId": "1561221991",
+      "version": null
+    },
+    {
+      "author": "MemeGoddess",
+      "name": "RunAndGun - Continued",
+      "steamId": "3562365100",
+      "version": null
+    },
+    {
+      "author": "Animal Mind",
+      "name": "Rus Map Preview",
+      "steamId": "2878663815",
+      "version": null
+    },
+    {
+      "author": "Animal Mind",
+      "name": "Rus Vanilla Weapons Expanded",
+      "steamId": "2425550787",
       "version": null
     },
     {
@@ -312,12 +540,48 @@
       "author": "Roolo; Dreadarm (independent maintainer)",
       "name": "Search and Destroy - Reworked",
       "steamId": "3812804328",
-      "version": "1.6.8"
+      "version": "1.8.0"
+    },
+    {
+      "author": "CH4AcKO3",
+      "name": "Search and Rescue",
+      "steamId": "3796056278",
+      "version": "0.1.0-alpha.26"
+    },
+    {
+      "author": "BustedPretex",
+      "name": "Show Buildable Material Count",
+      "steamId": "3245101540",
+      "version": null
+    },
+    {
+      "author": "astryl",
+      "name": "Show Me Your Tools - Forked",
+      "steamId": "3774821567",
+      "version": null
+    },
+    {
+      "author": "Oddbase",
+      "name": "Simple Amputation",
+      "steamId": "3530010642",
+      "version": null
     },
     {
       "author": "PeteTimesSix",
       "name": "Simple sidearms",
       "steamId": "927155256",
+      "version": null
+    },
+    {
+      "author": "VSK",
+      "name": "Simple Sidearms - Русский перевод",
+      "steamId": "2569415818",
+      "version": null
+    },
+    {
+      "author": "SinnerPen",
+      "name": "Sin's Bodies",
+      "steamId": "2785957782",
       "version": null
     },
     {
@@ -327,9 +591,129 @@
       "version": null
     },
     {
+      "author": "Mlie",
+      "name": "Some Things Float",
+      "steamId": "2940072380",
+      "version": "1.7.0"
+    },
+    {
       "author": "Nephlite,  Maxim,  Viceroy",
       "name": "Utility Columns",
       "steamId": "2013476665",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Trunken,  Sarg",
+      "name": "Vanilla Apparel Expanded",
+      "steamId": "1814987817",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  xrushha,  SmashPhil,  legodude17",
+      "name": "Vanilla Apparel Expanded — Accessories",
+      "steamId": "2521176396",
+      "version": null
+    },
+    {
+      "author": "OliveWizard",
+      "name": "Vanilla Apparel Expanded Russian Language Pack",
+      "steamId": "2133165949",
+      "version": "17.01"
+    },
+    {
+      "author": "Oskar Potocki,  Kikohi,  Helixien,  Sarg",
+      "name": "Vanilla Events Expanded",
+      "steamId": "1938420742",
+      "version": null
+    },
+    {
+      "author": "OliveWizard",
+      "name": "Vanilla Events Expanded Russian Language Pack",
+      "steamId": "2141736447",
+      "version": "17.01"
+    },
+    {
+      "author": "Oskar Potocki,  XeoNovaDan,  Orion,  Kikohi,  Taranchuk,  Sarg Bjornson,  Erdelf",
+      "name": "Vanilla Expanded Framework",
+      "steamId": "2023507013",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson",
+      "name": "Vanilla Furniture Expanded - Props and Decor",
+      "steamId": "2102143149",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Kikohi",
+      "name": "Vanilla Nutrient Paste Expanded",
+      "steamId": "2920385763",
+      "version": null
+    },
+    {
+      "author": "OliveWizard",
+      "name": "Vanilla Nutrient Paste Expanded Russian Language Pack",
+      "steamId": "3228395157",
+      "version": "17.01"
+    },
+    {
+      "author": "Oskar Potocki,  Taranchuk",
+      "name": "Vanilla Persona Weapons Expanded",
+      "steamId": "2826922787",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sokyran,  Taranchuk,  Sarg Bjornson",
+      "name": "Vanilla Weapons Expanded",
+      "steamId": "1814383360",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  AveryTheKitty,  Taranchuk,  Sokyran",
+      "name": "Vanilla Weapons Expanded - Coilguns",
+      "steamId": "2375692535",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Luizi,  xrushha",
+      "name": "Vanilla Weapons Expanded - Frontier",
+      "steamId": "2454918139",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki",
+      "name": "Vanilla Weapons Expanded - Grenades",
+      "steamId": "2194472657",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Taranchuk",
+      "name": "Vanilla Weapons Expanded - Heavy Weapons",
+      "steamId": "2329126791",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki",
+      "name": "Vanilla Weapons Expanded - Laser",
+      "steamId": "1989352844",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  SmashPhil",
+      "name": "Vanilla Weapons Expanded - Makeshift",
+      "steamId": "2419690698",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki",
+      "name": "Vanilla Weapons Expanded - Quickdraw",
+      "steamId": "1906780517",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki",
+      "name": "Vanilla Weapons Expanded - Tribal",
+      "steamId": "2454918552",
       "version": null
     },
     {
@@ -342,6 +726,12 @@
       "author": "Darv1n",
       "name": "Warehouse Storage Russian",
       "steamId": "3754815184",
+      "version": null
+    },
+    {
+      "author": "pureMJ",
+      "name": "While You Are Nearby",
+      "steamId": "2784585275",
       "version": null
     },
     {
@@ -360,6 +750,18 @@
       "author": "SeoHyeon",
       "name": "Yet Another Research Tree (YART)",
       "steamId": "3745434121",
+      "version": null
+    },
+    {
+      "author": "Дозер",
+      "name": "Русификатор RimHUD",
+      "steamId": "2013446952",
+      "version": null
+    },
+    {
+      "author": "L.Z|W.S",
+      "name": "Русский язык для Keyz' Allow Utilities",
+      "steamId": "3566175824",
       "version": null
     }
   ]

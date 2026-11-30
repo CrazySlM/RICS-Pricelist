@@ -8,8 +8,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Fog": {
     "DefName": "Fog",
@@ -20,8 +20,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Rain": {
     "DefName": "Rain",
@@ -32,8 +32,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "DryThunderstorm": {
     "DefName": "DryThunderstorm",
@@ -44,8 +44,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "RainyThunderstorm": {
     "DefName": "RainyThunderstorm",
@@ -56,8 +56,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "FoggyRain": {
     "DefName": "FoggyRain",
@@ -68,8 +68,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "SnowHard": {
     "DefName": "SnowHard",
@@ -80,8 +80,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "SnowGentle": {
     "DefName": "SnowGentle",
@@ -92,8 +92,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "BloodRain": {
     "DefName": "BloodRain",
@@ -102,10 +102,10 @@
     "BaseCost": 600,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Windy": {
     "DefName": "Windy",
@@ -116,8 +116,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "ToxRain": {
     "DefName": "ToxRain",
@@ -128,8 +128,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Sandstorm": {
     "DefName": "Sandstorm",
@@ -140,8 +140,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "BlindFog": {
     "DefName": "BlindFog",
@@ -152,8 +152,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Overcast": {
     "DefName": "Overcast",
@@ -164,8 +164,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "Blizzard": {
     "DefName": "Blizzard",
@@ -176,8 +176,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "TorrentialRain": {
     "DefName": "TorrentialRain",
@@ -188,20 +188,8 @@
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
-    "modactive": true,
-    "Version": 1
-  },
-  "AO_Sandstorm": {
-    "DefName": "AO_Sandstorm",
-    "Label": "песчаная буря",
-    "Description": "Песчаные бури снижают точность дальнобойного оружия, замедляют людей и заносят песком всё вокруг.",
-    "BaseCost": 300,
-    "KarmaType": "Bad",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "Atmosphere Overhaul",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "VEE_Whiteout": {
     "DefName": "VEE_Whiteout",
@@ -212,8 +200,8 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "VEE_Swelter": {
     "DefName": "VEE_Swelter",
@@ -224,8 +212,8 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "VEE_Inferno": {
     "DefName": "VEE_Inferno",
@@ -236,8 +224,8 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "VEE_PsychicRain": {
     "DefName": "VEE_PsychicRain",
@@ -248,8 +236,8 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   },
   "VEE_LongNight": {
     "DefName": "VEE_LongNight",
@@ -260,7 +248,7 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
-    "modactive": true,
-    "Version": 1
+    "modactive": false,
+    "Version": 2
   }
 }
